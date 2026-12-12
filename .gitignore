@@ -168,3 +168,8 @@ site/playground-licenses.txt
 *.pt
 *.pth
 *.safetensors
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
